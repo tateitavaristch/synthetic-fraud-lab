@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-fraud-lab"
+version = "0.1.0"
+description = "Synthetic fraud datasets and defensive attack-scenario simulator from public fraud typologies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+synthetic-fraud-lab = "synthetic_fraud_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
